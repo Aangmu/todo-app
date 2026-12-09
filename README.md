@@ -2,3 +2,4 @@
 This is an productivity app.
 Hello, this app keeps record of your daily activities.
 Daily activities recorded
+Padma Aangmu Lama
